@@ -1,0 +1,94 @@
+{
+  "run_id": "a192a3fa",
+  "business_name": "FixVerify Test",
+  "timestamp": "2025-12-16T12:19:47.380562",
+  "audits": {
+    "visual": {
+      "score": 70,
+      "issues": [],
+      "passed_checks": [
+        "Basic visual check"
+      ],
+      "recommendations": []
+    },
+    "seo": {
+      "score": 90,
+      "issues": [
+        "Missing Open Graph tag: og:image",
+        "Missing canonical URL"
+      ],
+      "passed_checks": [
+        "Title tag present",
+        "Meta description present",
+        "Open Graph: og:title present",
+        "Open Graph: og:description present",
+        "Open Graph: og:url present",
+        "Twitter Card tags present",
+        "Viewport meta tag present"
+      ],
+      "recommendations": [
+        "Add structured data (JSON-LD)",
+        "Add sitemap.xml",
+        "Add robots.txt"
+      ]
+    },
+    "accessibility": {
+      "score": 90,
+      "issues": [
+        "Missing skip navigation link for keyboard users",
+        "No focus indicators found in CSS (keyboard accessibility)"
+      ],
+      "passed_checks": [
+        "All images have alt text",
+        "ARIA landmarks present (3 found)",
+        "Language attribute present",
+        "Single H1 heading present"
+      ],
+      "recommendations": [
+        "Add ARIA labels to interactive elements",
+        "Test with screen reader",
+        "Check color contrast ratios"
+      ]
+    },
+    "performance": {
+      "score": 90,
+      "issues": [
+        "Images not using lazy loading",
+        "CSS may not be minified: style.css"
+      ],
+      "passed_checks": [
+        "Bundle size acceptable (39KB)",
+        "Images using modern formats"
+      ],
+      "recommendations": [
+        "Compress images to WebP",
+        "Enable Gzip/Brotli compression",
+        "Use CDN for assets"
+      ],
+      "metrics": {
+        "total_size_kb": 39.1220703125,
+        "file_count": 8,
+        "image_count": 0
+      }
+    }
+  },
+  "issues_found": [
+    "Missing Open Graph tag: og:image",
+    "Missing canonical URL",
+    "Missing skip navigation link for keyboard users",
+    "No focus indicators found in CSS (keyboard accessibility)",
+    "Images not using lazy loading",
+    "CSS may not be minified: style.css"
+  ],
+  "issues_fixed": [],
+  "issues_remaining": [
+    "Missing Open Graph tag: og:image",
+    "Missing canonical URL",
+    "Missing skip navigation link for keyboard users",
+    "No focus indicators found in CSS (keyboard accessibility)",
+    "Images not using lazy loading",
+    "CSS may not be minified: style.css"
+  ],
+  "deployment_blocked": true,
+  "overall_score": 40
+}
